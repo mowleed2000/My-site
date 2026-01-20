@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Equals Power</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .hero-image {
+            filter: grayscale(100%) contrast(110%);
+            transition: transform 0.8s ease-out;
+        }
+        .hero-container:hover .hero-image {
+            transform: scale(1.02);
+        }
+        .text-kern {
+            letter-spacing: 0.2em;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-white selection:text-black">
+
+    <!-- Branding Header -->
+    <header class="p-8 md:p-12">
+        <p class="text-xs font-bold uppercase tracking-[0.4em] text-white/40">
+            Knowledge Equals Power
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex flex-col items-center justify-center px-6">
+        <div class="max-w-4xl w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            
+            <!-- Imagery -->
+            <div class="hero-container overflow-hidden rounded-sm aspect-[3/4] md:aspect-auto md:h-[500px] bg-neutral-900 border border-white/10">
+                <img 
+                    src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1000" 
+                    alt="High Authority Architecture" 
+                    class="hero-image w-full h-full object-cover opacity-80"
+                >
+            </div>
+
+            <!-- Content -->
+            <div class="flex flex-col space-y-8">
+                <h1 class="text-4xl md:text-6xl font-bold leading-none tracking-tighter">
+                    The Internal<br>Framework.
+                </h1>
+                <p class="text-neutral-400 text-lg leading-relaxed max-w-sm">
+                    A singular document containing the essential logic required for total leverage. 
+                </p>
+                
+                <div class="pt-4">
+                    <button class="w-full md:w-auto px-12 py-5 bg-white text-black font-bold text-sm uppercase tracking-widest hover:bg-neutral-200 transition-colors duration-300">
+                        Set me free
+                    </button>
+                    <p class="mt-4 text-[10px] text-white/20 uppercase tracking-[0.2em]">
+                        Instant PDF Access
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-8 md:p-12 flex justify-between items-end">
+        <div class="text-[10px] text-white/20 uppercase tracking-widest">
+            © 2026 Archive
+        </div>
+        <div class="text-[10px] text-white/20 uppercase tracking-widest">
+            Privately Published
+        </div>
+    </footer>
+
+</body>
+</html>
